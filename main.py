@@ -63,5 +63,5 @@ def main():
             print(f"Результат: {result}")
 
 
-if __name__ == "__main__":
+if __name__ == "Учебный калькулятор":
     main()
