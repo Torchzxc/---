@@ -24,6 +24,7 @@ def average(numbers):
 
 
 def main():
+    print("Справка: выберите номер операции и введите числа по запросу. Для выхода введите 0.")
     operations = {
         "1": add,
         "2": subtract,
