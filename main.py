@@ -1,3 +1,4 @@
+print ("Калькулятор питон")
 def add(first, second):
     return first + second
 
@@ -63,5 +64,5 @@ def main():
             print(f"Результат: {result}")
 
 
-if __name__ == "Учебный калькулятор":
+if __name__ == "__main__":
     main()
