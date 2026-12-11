@@ -39,7 +39,7 @@ def main():
         print("5. Среднее арифметическое")
         print("0. Выход")
 
-        choice = input("Выберите пункт: ").strip()
+        choice = input("Введитне номер пункта меню:").strip()
 
         if choice == "0":
             print("Работа завершена.")
