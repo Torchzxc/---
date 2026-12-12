@@ -2,3 +2,10 @@ __pycache__/
 *.pyc
 .venv/
 .env
+
+.env.*
+!.env.example
+*.log
+.idea/
+practice5/diagnostics/
+practice5/http/
