@@ -1,0 +1,10 @@
+name: Python Calculator
+version: "1.0"
+developer: Kolekonov
+features:
+  - Addition
+  - Subtraction
+  - Multiplication
+  - Division
+  - Average
+debug: false

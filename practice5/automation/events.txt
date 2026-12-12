@@ -1,0 +1,15 @@
+INFO Application started
+INFO Configuration loaded
+INFO User connected
+WARNING Low memory
+INFO Calculation started
+ERROR Division by zero
+INFO Operation completed
+WARNING Invalid input
+INFO Menu opened
+ERROR File not found
+INFO Data loaded
+INFO Calculation completed
+WARNING Connection timeout
+ERROR Invalid operation
+INFO Application closed
