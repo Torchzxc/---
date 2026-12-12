@@ -134,3 +134,9 @@ py -m unittest -v
 
 - [Главная страница Wiki](https://github.com/Torchzxc/---/wiki)
 - [Часто задаваемые вопросы](https://github.com/Torchzxc/---/wiki/FAQ)
+
+## Официальный сайт документации
+
+Техническая документация проекта опубликована с помощью GitHub Pages.
+
+[Перейти на сайт документации](https://torchzxc.github.io/---/)
