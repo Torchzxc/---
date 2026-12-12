@@ -47,7 +47,7 @@ def main():
             break
 
         if choice not in operations and choice != "5":
-            print("Неверный пункт меню.")
+            print("Такого нет. Введите от 1 до 5 или 0 для прекращения.")
             continue
 
         try:
