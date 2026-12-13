@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Учебный калькулятор</title>
+<style>
+body {
+    background: #17120f;
+    color: #fff3e5;
+    font-family: Arial, sans-serif;
+    max-width: 760px;
+    margin: 70px auto;
+    padding: 20px;
+}
+main {
+    background: #281d17;
+    border: 1px solid #874822;
+    border-radius: 20px;
+    padding: 40px;
+}
+h1 {
+    color: #ff8c32;
+    font-size: 38px;
+}
+h2 { color: #ffad66; }
+li {
+    margin: 12px 0;
+}
+button {
+    background: #ff8529;
+    color: #21150c;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover { background: #ffad66; }
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Учебный калькулятор на Python</h1>
+<p>Практическая работа №6 — Колеконов</p>
+<p>Консольная программа для выполнения математических операций.</p>
+
+<h2>Возможности программы</h2>
+<ul>
+<li>Сложение</li>
+<li>Вычитание</li>
+<li>Умножение</li>
+<li>Деление</li>
+<li>Среднее арифметическое</li>
+</ul>
+
+<h2>Диагностика соединения</h2>
+<button onclick="checkConnection()">Проверить соединение</button>
+<p id="result">Ожидание проверки...</p>
+
+<script>
+async function checkConnection() {
+    const result = document.getElementById("result");
+    try {
+        const response = await fetch("data.json");
+        if (!response.ok) {
+            throw new Error("HTTP " + response.status);
+        }
+        const data = await response.json();
+        result.textContent = data.status + " — " + data.message;
+        result.style.color = "#82df91";
+        console.log(data);
+    } catch (error) {
+        result.textContent = "Ошибка: " + error.message;
+        result.style.color = "#ff6666";
+        console.error(error);
+    }
+}
+</script>
+<h2>Защита от XSS</h2>
+
+<p>Введите комментарий для безопасного отображения:</p>
+
+<input id="comment" type="text"
+placeholder="Введите комментарий"
+style="width:90%;padding:14px;border-radius:8px;
+background:#403027;color:white;
+border:1px solid orange;font-size:17px;">
+
+<br><br>
+
+<button onclick="showComment()">
+Показать комментарий
+</button>
+
+<h3>Результат проверки:</h3>
+
+<p id="output"
+style="color:#ffad66;font-size:20px;white-space:pre-wrap;
+overflow-wrap:anywhere;"></p>
+
+<script>
+function showComment() {
+    const input = document.getElementById("comment");
+    const output = document.getElementById("output");
+    output.textContent = input.value;
+}
+</script></main>
+</body>
+</html>
+
